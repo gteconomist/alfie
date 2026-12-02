@@ -127,6 +127,11 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:30px 0 46px;colo
   color:var(--bone-dim);font-size:15px;line-height:1.65}
 .pubnote b{color:var(--bone)}
 
+.fact .f-v a{color:var(--brass-2);border-bottom:1px solid rgba(198,151,73,.35);padding-bottom:1px}
+.fact .f-v a:hover{color:var(--bone)}
+.prose p a,.pub-item p a{color:var(--brass-2);border-bottom:1px solid rgba(198,151,73,.35);padding-bottom:1px}
+.prose p a:hover,.pub-item p a:hover{color:var(--bone)}
+
 /* ---------- Interior page hero (LOCI / Research / Contact) ---------- */
 .page-hero{padding:52px 0 8px;max-width:74ch}
 .page-hero h1{font-family:"Newsreader",serif;font-weight:400;font-size:clamp(32px,4.6vw,50px);
